@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Leonardo !
 
-**étudiant en ingénierie logicielle chez ESIEE Paris **
+**Etudiant en ingénierie logicielle chez ESIEE Paris**
 
 Je suis passionné par la conception de solutions logicielles complètes et le développement d'applications métiers. Actuellement en formation, j'aime coder des projets concrets et me lancer des défis techniques.
 
