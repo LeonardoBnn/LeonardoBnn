@@ -1,22 +1,20 @@
 # 👋 Bonjour, je suis Leonardo !
 
-**Futur étudiant en ingénierie logicielle chez ESIEE Paris | À la recherche d'une alternance**
+**étudiant en ingénierie logicielle chez ESIEE Paris **
 
 Je suis passionné par la conception de solutions logicielles complètes et le développement d'applications métiers. Actuellement en formation, j'aime coder des projets concrets et me lancer des défis techniques.
 
 ---
 
 ## À propos de moi
-* Actuellement étudiant en **BTS SIO option SLAM (Solutions Logicielles et Applications Métiers)**.
-* **En recherche active d'une alternance** pour septembre 2025 (cycle ingénieur ESIEE).
-* Je viens de finaliser [**MedInfo**](https://github.com/LeonardoBnn/medinfo), un système d'information complet combinant PHP et Java pour la gestion de centres médicaux.
-* En ce moment, je me perfectionne sur le développement de solutions applicatives avec des frameworks modernes sous Java.
+* Actuellement étudiant en **Ingénierie informatique**.
+* En ce moment, je me perfectionne sur le développement de solutions applicatives avec des frameworks modernes sous Java et Typescript (Web).
 
 ---
 
 ## Expérience Professionnelle
 
-**Testeur Logiciel (Alternance) chez SNCF Sûreté** *(Depuis septembre 2024)*
+**Testeur Logiciel (Alternance) chez SNCF Sûreté** *(Depuis septembre 2025)*
 Au sein de la DSI, je participe à la garantie de la qualité logicielle sur un projet Java d'envergure. C'est dans ce contexte exigeant que je me suis spécialisé dans l'automatisation.
 * **Tests E2E (Playwright & TypeScript) :** Conception et automatisation de tests de bout en bout sur une application web moderne pour limiter les régressions.
 * **Assurance Qualité :** Rédaction de cas de tests fonctionnels, spécifications d'API et suivi rigoureux des anomalies.
